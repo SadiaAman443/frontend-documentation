@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A complete Frontend Engineering course covering modern web development, professional workflows, milestones, and a production-ready capstone project.">
+  <meta name="theme-color" content="#2563eb">
+  <title>Frontend Engineering | Complete Course</title>
+  <link rel="stylesheet" href="style.css?v=20260703">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#hero" aria-label="Frontend Engineering home">
+        <span class="brand-mark" aria-hidden="true">FE</span>
+        <span class="brand-copy">
+          <strong>Frontend</strong>
+          <small>Engineering</small>
+        </span>
+      </a>
+
+      <div class="nav-shortcuts" aria-label="Featured sections">
+        <a href="#why-frontend">Why Frontend</a>
+        <a href="#project-statement">The Project</a>
+        <a href="#learning-pathway">Pathway</a>
+        <a href="#capstone-project">Capstone</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+        <button class="course-map-button" type="button" aria-expanded="false" aria-controls="course-map">
+          <span>Course map</span>
+          <span class="map-chevron" aria-hidden="true"></span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="course-map" aria-label="Open course navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="course-map" id="course-map" aria-hidden="true">
+      <div class="course-map-inner container">
+        <div class="course-map-heading">
+          <p class="eyebrow">Navigate the full program</p>
+          <p>Every course section, one click away.</p>
+        </div>
+        <div class="course-map-links">
+          <a href="#hero"><span>01</span>Hero</a>
+          <a href="#why-frontend"><span>02</span>Why Frontend</a>
+          <a href="#industry-impact"><span>03</span>Industry Impact</a>
+          <a href="#career-opportunities"><span>04</span>Career Opportunities</a>
+          <a href="#course-mission"><span>05</span>Course Mission</a>
+          <a href="#expertise"><span>06</span>Expertise</a>
+          <a href="#industry-tools"><span>07</span>Industry Tools</a>
+          <a href="#core-functions"><span>08</span>Core Functions</a>
+          <a href="#project-statement"><span>09</span>Project Statement</a>
+          <a href="#project-specification"><span>10</span>Project Specification</a>
+          <a href="#team-structure"><span>11</span>Team Structure</a>
+          <a href="#faculty-team"><span>12</span>Faculty Team</a>
+          <a href="#agile-workflow"><span>13</span>Agile Workflow</a>
+          <a href="#learning-pathway"><span>14</span>Learning Pathway</a>
+          <a href="#milestones"><span>15</span>Milestones</a>
+          <a href="#capstone-project"><span>16</span>Capstone Project</a>
+          <a href="#deliverables"><span>17</span>Deliverables</a>
+          <a href="#system-architecture"><span>18</span>System Architecture</a>
+          <a href="#evaluation-criteria"><span>19</span>Evaluation Criteria</a>
+          <a href="#certification-pathway"><span>20</span>Certification Pathway</a>
+          <a href="#graduate-advantage"><span>21</span>Graduate Advantage</a>
+          <a href="#sdd-workflow"><span>22</span>SDD Workflow</a>
+          <a href="#footer"><span>23</span>Footer</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+      <div class="hero-grid container">
+        <div class="hero-content reveal">
+          <span class="hero-badge"><span aria-hidden="true"></span> Industry-ready learning pathway</span>
+          <h1 id="hero-title">Frontend <em>Engineering</em></h1>
+          <p class="hero-lead">Frontend Engineering is the discipline of designing and developing the user-facing part of web applications. Every interface users interact with—from websites and dashboards to mobile-responsive applications—is built using frontend technologies.</p>
+          <p>A Frontend Engineer transforms business requirements into intuitive, responsive, accessible, and high-performance digital experiences.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#learning-pathway">Explore the curriculum <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#capstone-project">View capstone project</a>
+          </div>
+          <div class="hero-metrics" aria-label="Course highlights">
+            <div><strong data-counter="5">0</strong><span>Learning milestones</span></div>
+            <div><strong data-counter="9">0</strong><span>Industry tools</span></div>
+            <div><strong data-counter="100" data-suffix="%">0</strong><span>Evaluation mapped</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Animated frontend engineering workspace illustration">
+          <div class="code-window">
+            <div class="window-bar"><i></i><i></i><i></i><span>smart-campus.js</span></div>
+            <div class="code-body" aria-hidden="true">
+              <span class="code-line line-one"></span>
+              <span class="code-line line-two"></span>
+              <span class="code-line line-three"></span>
+              <span class="code-line line-four"></span>
+              <div class="code-component">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-line line-five"></span>
+              <span class="code-line line-six"></span>
+            </div>
+          </div>
+          <div class="floating-chip chip-html"><span>&lt;/&gt;</span> Semantic</div>
+          <div class="floating-chip chip-css"><span>#</span> Responsive</div>
+          <div class="floating-chip chip-js"><span>JS</span> Interactive</div>
+          <div class="visual-status"><span aria-hidden="true"></span> Production ready</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#why-frontend" aria-label="Scroll to Why Frontend"><span></span></a>
+    </section>
+
+    <section class="section section-soft" id="why-frontend" aria-labelledby="why-title">
+      <div class="container split-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The discipline</p>
+          <h2 id="why-title">Why Frontend?</h2>
+          <p>Frontend Engineering is the bridge between ideas and the interfaces people use every day.</p>
+        </div>
+        <div class="why-panel reveal">
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <p>Frontend Engineering is the discipline of designing and developing the user-facing part of web applications. Every interface users interact with—from websites and dashboards to mobile-responsive applications—is built using frontend technologies.</p>
+          <p>A Frontend Engineer transforms business requirements into intuitive, responsive, accessible, and high-performance digital experiences.</p>
+          <div class="quality-row" aria-label="Core experience qualities">
+            <span>Intuitive</span><span>Responsive</span><span>Accessible</span><span>High-performance</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="industry-impact" aria-labelledby="industry-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Built for every sector</p>
+          <h2 id="industry-title">Industry Impact</h2>
+          <p>Frontend Engineering is a critical part of software development across multiple industries, including:</p>
+        </div>
+        <div class="industry-grid stagger-group">
+          <article class="impact-card reveal"><span aria-hidden="true">🛒</span><h3>E-Commerce</h3></article>
+          <article class="impact-card reveal"><span aria-hidden="true">🏥</span><h3>Healthcare</h3></article>
+          <article class="impact-card reveal"><span aria-hidden="true">💳</span><h3>Banking &amp; Finance</h3></article>
+          <article class="impact-card reveal"><span aria-hidden="true">🎓</span><h3>Education</h3></article>
+          <article class="impact-card reveal"><span aria-hidden="true">🤖</span><h3>Artificial Intelligence Platforms</h3></article>
+          <article class="impact-card reveal"><span aria-hidden="true">☁️</span><h3>SaaS Products</h3></article>
+          <article class="impact-card reveal"><span aria-hidden="true">🏛</span><h3>Government Services</h3></article>
+          <article class="impact-card reveal"><span aria-hidden="true">🏢</span><h3>Enterprise Applications</h3></article>
+        </div>
+        <p class="section-closing reveal">Frontend engineers build the interfaces that millions of users interact with every day.</p>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="career-opportunities" aria-labelledby="career-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Where this can take you</p>
+          <h2 id="career-title">Career Opportunities</h2>
+          <p>Upon successful completion of this course, learners will be prepared for roles such as:</p>
+        </div>
+        <div class="career-cloud reveal">
+          <span>Frontend Developer</span>
+          <span>React Developer</span>
+          <span>Next.js Developer</span>
+          <span>UI Engineer</span>
+          <span>Web Application Developer</span>
+          <span>Software Engineer</span>
+          <span>Freelance Frontend Developer</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="course-mission" aria-labelledby="mission-title">
+      <div class="container mission-layout">
+        <div class="mission-card reveal">
+          <p class="eyebrow">Course Mission</p>
+          <h2 id="mission-title">Build engineers who can ship.</h2>
+          <p>The mission of this course is to develop industry-ready Frontend Engineers capable of designing, building, testing, and deploying modern web applications.</p>
+        </div>
+        <div class="checklist-panel reveal">
+          <h3>Students will learn to:</h3>
+          <ul class="check-list">
+            <li>Develop responsive websites and web applications.</li>
+            <li>Build user-friendly and accessible interfaces.</li>
+            <li>Collaborate effectively within software development teams.</li>
+            <li>Use modern frontend development tools and workflows.</li>
+            <li>Follow industry-standard development practices.</li>
+            <li>Build portfolio-ready projects for internships and job opportunities.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="expertise" aria-labelledby="expertise-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">The technical toolkit</p>
+          <h2 id="expertise-title">Expertise</h2>
+          <p>By the end of this course, learners will gain proficiency in:</p>
+        </div>
+        <div class="skills-grid stagger-group">
+          <article class="skill-card reveal"><span>01</span><h3>Semantic HTML5</h3></article>
+          <article class="skill-card reveal"><span>02</span><h3>Modern CSS3</h3></article>
+          <article class="skill-card reveal"><span>03</span><h3>Responsive Web Design</h3></article>
+          <article class="skill-card reveal"><span>04</span><h3>JavaScript (ES6+)</h3></article>
+          <article class="skill-card reveal"><span>05</span><h3>DOM Manipulation</h3></article>
+          <article class="skill-card reveal"><span>06</span><h3>Component-Based Development</h3></article>
+          <article class="skill-card reveal"><span>07</span><h3>React.js</h3></article>
+          <article class="skill-card reveal"><span>08</span><h3>API Integration</h3></article>
+          <article class="skill-card reveal"><span>09</span><h3>Version Control with Git</h3></article>
+          <article class="skill-card reveal"><span>10</span><h3>Performance Optimization</h3></article>
+          <article class="skill-card reveal"><span>11</span><h3>Accessibility (WCAG Standards)</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="industry-tools" aria-labelledby="tools-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Professional workflow</p>
+          <h2 id="tools-title">Industry Tools</h2>
+          <p>Students will work with professional tools commonly used in software development.</p>
+        </div>
+        <div class="table-shell reveal" tabindex="0" role="region" aria-label="Industry tools table">
+          <table>
+            <caption class="sr-only">Industry tools and their purpose</caption>
+            <thead><tr><th scope="col">Tool</th><th scope="col">Purpose</th></tr></thead>
+            <tbody>
+              <tr><td><span class="tool-monogram">VS</span>VS Code</td><td>Code Editor</td></tr>
+              <tr><td><span class="tool-monogram">GH</span>Git &amp; GitHub</td><td>Version Control</td></tr>
+              <tr><td><span class="tool-monogram">CD</span>Chrome DevTools</td><td>Debugging &amp; Inspection</td></tr>
+              <tr><td><span class="tool-monogram">FG</span>Figma</td><td>UI/UX Design Collaboration</td></tr>
+              <tr><td><span class="tool-monogram">RE</span>React</td><td>Frontend Library</td></tr>
+              <tr><td><span class="tool-monogram">NX</span>Next.js</td><td>React Framework</td></tr>
+              <tr><td><span class="tool-monogram">TW</span>Tailwind CSS</td><td>Utility-First CSS Framework</td></tr>
+              <tr><td><span class="tool-monogram">VC</span>Vercel</td><td>Application Deployment</td></tr>
+              <tr><td><span class="tool-monogram">PM</span>Postman</td><td>API Testing</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-blueprint" id="core-functions" aria-labelledby="core-title">
+      <div class="container core-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Role definition</p>
+          <h2 id="core-title">Core Function</h2>
+          <p>A Frontend Engineer is responsible for converting business requirements and UI/UX designs into responsive, interactive, and production-ready web applications.</p>
+          <p>The primary responsibilities include:</p>
+        </div>
+        <ol class="function-list reveal">
+          <li><span>01</span>Developing user interfaces.</li>
+          <li><span>02</span>Implementing responsive layouts.</li>
+          <li><span>03</span>Integrating frontend applications with backend APIs.</li>
+          <li><span>04</span>Ensuring accessibility and usability.</li>
+          <li><span>05</span>Optimizing application performance.</li>
+          <li><span>06</span>Maintaining clean and reusable code.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="project-statement" aria-labelledby="statement-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Real-world brief</p>
+          <h2 id="statement-title">Project Statement</h2>
+        </div>
+        <article class="project-brief reveal">
+          <div class="brief-client">
+            <span>Client</span>
+            <h3>EduSpark Technologies</h3>
+            <div class="client-emblem" aria-hidden="true"><span></span></div>
+          </div>
+          <div class="brief-content">
+            <div>
+              <p class="brief-label">Business Problem</p>
+              <p>Educational institutions often rely on multiple disconnected systems to manage attendance, assignments, course materials, notices, events, and communication. This fragmented approach results in a poor user experience and inefficient workflows.</p>
+            </div>
+            <div>
+              <p class="brief-label">Project Objective</p>
+              <p>Design and develop a unified frontend platform that enables students and faculty to manage all academic activities through a single, responsive web application.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="project-specification" aria-labelledby="specification-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Product scope</p>
+          <h2 id="specification-title">Project Specification</h2>
+          <p>Students are expected to develop the following application modules:</p>
+        </div>
+        <div class="module-grid stagger-group">
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">01</div><h3>Authentication</h3>
+            <ul><li>User Login</li><li>Registration</li><li>Forgot Password</li><li>Password Reset</li></ul>
+          </article>
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">02</div><h3>Dashboard</h3>
+            <ul><li>Student Dashboard</li><li>Faculty Dashboard</li></ul>
+          </article>
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">03</div><h3>Course Management</h3>
+            <ul><li>Course Catalog</li><li>Enrollment Management</li><li>Learning Progress</li></ul>
+          </article>
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">04</div><h3>Assignment Management</h3>
+            <ul><li>View Assignments</li><li>Assignment Submission</li><li>Due Date Tracking</li></ul>
+          </article>
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">05</div><h3>Attendance</h3>
+            <ul><li>Attendance Dashboard</li><li>Attendance Reports</li></ul>
+          </article>
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">06</div><h3>Notifications</h3>
+            <ul><li>Announcements</li><li>Academic Events</li><li>Reminders</li></ul>
+          </article>
+          <article class="module-card reveal">
+            <div class="module-icon" aria-hidden="true">07</div><h3>User Profile</h3>
+            <ul><li>Student Profile</li><li>Account Settings</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team-structure" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Industry simulation</p>
+          <h2 id="team-title">Team Structure</h2>
+          <p>Students will work in Agile teams to simulate a real software development environment.</p>
+        </div>
+        <div class="accordion role-accordion reveal">
+          <details open>
+            <summary><span class="role-number">01</span><span>Product Owner</span><i aria-hidden="true"></i></summary>
+            <div class="details-content"><h3>Responsibilities</h3><ul><li>Understand business requirements.</li><li>Prioritize product features.</li><li>Validate project deliverables.</li></ul></div>
+          </details>
+          <details>
+            <summary><span class="role-number">02</span><span>Scrum Master / Project Manager</span><i aria-hidden="true"></i></summary>
+            <div class="details-content"><h3>Responsibilities</h3><ul><li>Sprint planning.</li><li>Task assignment.</li><li>Team coordination.</li><li>Risk management.</li></ul></div>
+          </details>
+          <details>
+            <summary><span class="role-number">03</span><span>UI/UX Designer</span><i aria-hidden="true"></i></summary>
+            <div class="details-content"><h3>Responsibilities</h3><ul><li>User research.</li><li>Wireframe creation.</li><li>Design system development.</li><li>Interactive prototyping.</li></ul></div>
+          </details>
+          <details>
+            <summary><span class="role-number">04</span><span>Frontend Developer</span><i aria-hidden="true"></i></summary>
+            <div class="details-content"><h3>Responsibilities</h3><ul><li>HTML implementation.</li><li>CSS architecture.</li><li>JavaScript development.</li><li>React component development.</li><li>API integration.</li></ul></div>
+          </details>
+          <details>
+            <summary><span class="role-number">05</span><span>Quality Assurance (QA) Engineer</span><i aria-hidden="true"></i></summary>
+            <div class="details-content"><h3>Responsibilities</h3><ul><li>Functional testing.</li><li>UI testing.</li><li>Cross-browser compatibility testing.</li><li>Bug reporting and validation.</li></ul></div>
+          </details>
+          <details>
+            <summary><span class="role-number">06</span><span>Documentation Engineer</span><i aria-hidden="true"></i></summary>
+            <div class="details-content"><h3>Responsibilities</h3><ul><li>Technical documentation.</li><li>Sprint reports.</li><li>User manuals.</li><li>Final project presentation.</li></ul></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="faculty-team" aria-labelledby="faculty-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Guidance at every stage</p>
+          <h2 id="faculty-title">Faculty Team</h2>
+          <p>Faculty members act as mentors throughout the project lifecycle.</p>
+        </div>
+        <div class="mentor-grid stagger-group">
+          <article class="mentor-card reveal"><span class="mentor-index">01</span><h3>Technical Mentor</h3><ul><li>Programming guidance</li><li>Code reviews</li><li>Architecture discussions</li><li>Debugging support</li></ul></article>
+          <article class="mentor-card reveal"><span class="mentor-index">02</span><h3>UI/UX Mentor</h3><ul><li>Design thinking</li><li>Accessibility reviews</li><li>User experience guidance</li></ul></article>
+          <article class="mentor-card reveal"><span class="mentor-index">03</span><h3>Agile Coach</h3><ul><li>Sprint planning</li><li>Agile methodology</li><li>Team collaboration</li></ul></article>
+          <article class="mentor-card reveal"><span class="mentor-index">04</span><h3>Industry Reviewer</h3><ul><li>Weekly project reviews</li><li>Code quality assessment</li><li>Industry best practices</li><li>Career guidance</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agile-workflow" aria-labelledby="agile-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Team Collaboration</p>
+          <h2 id="agile-title">Agile Workflow</h2>
+          <p>Students will follow an Agile Scrum workflow.</p>
+          <h3>Weekly Sprint Activities</h3>
+        </div>
+        <div class="week-track reveal">
+          <article><span>MON</span><h3>Monday</h3><p>Requirement Analysis</p></article>
+          <article><span>TUE</span><h3>Tuesday</h3><p>Sprint Planning</p></article>
+          <article><span>WED</span><h3>Wednesday</h3><p>UI/UX Design Review</p></article>
+          <article><span>THU</span><h3>Thursday</h3><p>Development</p></article>
+          <article><span>FRI</span><h3>Friday</h3><p>Code Review &amp; Testing</p></article>
+          <article><span>SAT</span><h3>Saturday</h3><p>Sprint Demo</p><p>Retrospective Meeting</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pathway" id="learning-pathway" aria-labelledby="pathway-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">From foundations to production</p>
+          <h2 id="pathway-title">Learning Pathway</h2>
+          <p>Five connected milestones turn core web concepts into production engineering capability.</p>
+        </div>
+        <div class="timeline" aria-label="Five course milestones">
+          <div class="timeline-progress" aria-hidden="true"><span></span></div>
+          <article class="timeline-item reveal"><span class="timeline-dot">01</span><div><p>Milestone 1</p><h3>Web Foundations</h3><span>Portfolio Landing Page</span></div></article>
+          <article class="timeline-item reveal"><span class="timeline-dot">02</span><div><p>Milestone 2</p><h3>Responsive User Interface</h3><span>Restaurant Website</span></div></article>
+          <article class="timeline-item reveal"><span class="timeline-dot">03</span><div><p>Milestone 3</p><h3>Interactive Web Applications</h3><span>Task Management Application</span></div></article>
+          <article class="timeline-item reveal"><span class="timeline-dot">04</span><div><p>Milestone 4</p><h3>Modern Frontend Development</h3><span>Student Dashboard</span></div></article>
+          <article class="timeline-item reveal"><span class="timeline-dot">05</span><div><p>Milestone 5</p><h3>Production Engineering</h3><span>Learning Management System (LMS) Frontend</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="milestones" aria-labelledby="milestones-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Curriculum detail</p>
+          <h2 id="milestones-title">Milestones</h2>
+          <p>Each milestone combines focused topics with a practical project.</p>
+        </div>
+        <div class="milestone-stack">
+          <article class="milestone-card reveal">
+            <div class="milestone-title"><span>01</span><div><p>Milestone 1 – Web Foundations</p><h3>Web Foundations</h3></div></div>
+            <div class="milestone-topics"><h4>Topics</h4><ul><li>Internet Fundamentals</li><li>Browser Architecture</li><li>Semantic HTML5</li><li>Accessibility Basics</li></ul></div>
+            <div class="milestone-project"><span>Project</span><strong>Portfolio Landing Page</strong></div>
+          </article>
+          <article class="milestone-card reveal">
+            <div class="milestone-title"><span>02</span><div><p>Milestone 2 – Responsive User Interface</p><h3>Responsive User Interface</h3></div></div>
+            <div class="milestone-topics"><h4>Topics</h4><ul><li>CSS3</li><li>Flexbox</li><li>CSS Grid</li><li>Responsive Design</li></ul></div>
+            <div class="milestone-project"><span>Project</span><strong>Restaurant Website</strong></div>
+          </article>
+          <article class="milestone-card reveal">
+            <div class="milestone-title"><span>03</span><div><p>Milestone 3 – Interactive Web Applications</p><h3>Interactive Web Applications</h3></div></div>
+            <div class="milestone-topics"><h4>Topics</h4><ul><li>JavaScript</li><li>DOM Manipulation</li><li>Events</li><li>Forms</li><li>Validation</li></ul></div>
+            <div class="milestone-project"><span>Project</span><strong>Task Management Application</strong></div>
+          </article>
+          <article class="milestone-card reveal">
+            <div class="milestone-title"><span>04</span><div><p>Milestone 4 – Modern Frontend Development</p><h3>Modern Frontend Development</h3></div></div>
+            <div class="milestone-topics"><h4>Topics</h4><ul><li>React Components</li><li>Props</li><li>State Management</li><li>Routing</li></ul></div>
+            <div class="milestone-project"><span>Project</span><strong>Student Dashboard</strong></div>
+          </article>
+          <article class="milestone-card reveal">
+            <div class="milestone-title"><span>05</span><div><p>Milestone 5 – Production Engineering</p><h3>Production Engineering</h3></div></div>
+            <div class="milestone-topics"><h4>Topics</h4><ul><li>API Integration</li><li>Authentication</li><li>Performance Optimization</li><li>Deployment</li></ul></div>
+            <div class="milestone-project"><span>Project</span><strong>Learning Management System (LMS) Frontend</strong></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section capstone-section" id="capstone-project" aria-labelledby="capstone-title">
+      <div class="capstone-glow" aria-hidden="true"></div>
+      <div class="container capstone-layout">
+        <div class="capstone-intro reveal">
+          <p class="eyebrow">Capstone Project</p>
+          <span class="capstone-label">Final build</span>
+          <h2 id="capstone-title">Smart Campus Platform</h2>
+          <h3>Objective</h3>
+          <p>Develop a production-ready frontend application for a modern educational institution.</p>
+        </div>
+        <div class="capstone-modules reveal">
+          <h3>Functional Modules</h3>
+          <ul>
+            <li>Authentication</li><li>Student Dashboard</li><li>Faculty Dashboard</li><li>Attendance Management</li><li>Course Management</li><li>Assignment Portal</li><li>Event Management</li><li>Notification Center</li><li>AI Assistant Interface</li><li>User Profile</li><li>Settings</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="deliverables" aria-labelledby="deliverables-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">What teams will produce</p>
+          <h2 id="deliverables-title">Expected Deliverables</h2>
+        </div>
+        <div class="deliverable-grid stagger-group">
+          <article class="deliverable-card reveal"><span>01</span><h3>Requirement Analysis Document</h3></article>
+          <article class="deliverable-card reveal"><span>02</span><h3>User Personas</h3></article>
+          <article class="deliverable-card reveal"><span>03</span><h3>Wireframes</h3></article>
+          <article class="deliverable-card reveal"><span>04</span><h3>Design System</h3></article>
+          <article class="deliverable-card reveal"><span>05</span><h3>Component Library</h3></article>
+          <article class="deliverable-card reveal"><span>06</span><h3>Responsive Frontend Application</h3></article>
+          <article class="deliverable-card reveal"><span>07</span><h3>API Integration</h3></article>
+          <article class="deliverable-card reveal"><span>08</span><h3>GitHub Repository</h3></article>
+          <article class="deliverable-card reveal"><span>09</span><h3>Testing Report</h3></article>
+          <article class="deliverable-card reveal"><span>10</span><h3>Deployment</h3></article>
+          <article class="deliverable-card reveal"><span>11</span><h3>Final Project Presentation</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="system-architecture" aria-labelledby="architecture-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">From user to data</p>
+          <h2 id="architecture-title">System Architecture</h2>
+        </div>
+        <div class="architecture-flow reveal" role="img" aria-label="System architecture flows from Students and Faculty through the browser, frontend, API, authentication, backend services, and database">
+          <div class="architecture-node node-users"><span aria-hidden="true">01</span><strong>Students / Faculty</strong></div>
+          <div class="flow-arrow" aria-hidden="true"><i></i></div>
+          <div class="architecture-node"><span aria-hidden="true">02</span><strong>Web Browser</strong><small>(Chrome / Edge / Mobile)</small></div>
+          <div class="flow-arrow" aria-hidden="true"><i></i></div>
+          <div class="architecture-node node-primary"><span aria-hidden="true">03</span><strong>React / Next.js Frontend</strong></div>
+          <div class="flow-arrow" aria-hidden="true"><i></i></div>
+          <div class="architecture-node"><span aria-hidden="true">04</span><strong>REST API / GraphQL</strong></div>
+          <div class="flow-arrow" aria-hidden="true"><i></i></div>
+          <div class="architecture-node"><span aria-hidden="true">05</span><strong>Authentication Service</strong></div>
+          <div class="flow-arrow" aria-hidden="true"><i></i></div>
+          <div class="architecture-node"><span aria-hidden="true">06</span><strong>Backend Services</strong></div>
+          <div class="flow-arrow" aria-hidden="true"><i></i></div>
+          <div class="architecture-node node-database"><span aria-hidden="true">07</span><strong>Database</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="evaluation-criteria" aria-labelledby="evaluation-title">
+      <div class="container evaluation-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Transparent assessment</p>
+          <h2 id="evaluation-title">Evaluation Criteria</h2>
+          <p>Every project outcome is mapped to a clear percentage of the final evaluation.</p>
+          <div class="evaluation-total"><span data-counter="100" data-suffix="%">0</span><small>Total weightage</small></div>
+        </div>
+        <div class="table-shell evaluation-table reveal" tabindex="0" role="region" aria-label="Evaluation criteria table">
+          <table>
+            <caption class="sr-only">Evaluation criteria and weightage</caption>
+            <thead><tr><th scope="col">Criteria</th><th scope="col">Weightage</th></tr></thead>
+            <tbody>
+              <tr><td>Requirement Analysis</td><td><span>10%</span><i class="bar bar-10" aria-hidden="true"></i></td></tr>
+              <tr><td>UI/UX Design</td><td><span>15%</span><i class="bar bar-15" aria-hidden="true"></i></td></tr>
+              <tr><td>Responsive Design</td><td><span>10%</span><i class="bar bar-10" aria-hidden="true"></i></td></tr>
+              <tr><td>HTML &amp; CSS Quality</td><td><span>10%</span><i class="bar bar-10" aria-hidden="true"></i></td></tr>
+              <tr><td>JavaScript Logic</td><td><span>15%</span><i class="bar bar-15" aria-hidden="true"></i></td></tr>
+              <tr><td>React Architecture</td><td><span>10%</span><i class="bar bar-10" aria-hidden="true"></i></td></tr>
+              <tr><td>API Integration</td><td><span>10%</span><i class="bar bar-10" aria-hidden="true"></i></td></tr>
+              <tr><td>Team Collaboration</td><td><span>5%</span><i class="bar bar-5" aria-hidden="true"></i></td></tr>
+              <tr><td>Documentation</td><td><span>5%</span><i class="bar bar-5" aria-hidden="true"></i></td></tr>
+              <tr><td>Testing &amp; Bug Resolution</td><td><span>5%</span><i class="bar bar-5" aria-hidden="true"></i></td></tr>
+              <tr><td>Final Demonstration &amp; Presentation</td><td><span>5%</span><i class="bar bar-5" aria-hidden="true"></i></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certification-section" id="certification-pathway" aria-labelledby="certification-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Progress with purpose</p>
+          <h2 id="certification-title">Certification Pathway</h2>
+        </div>
+        <ol class="certification-flow reveal">
+          <li><span>01</span><strong>Frontend Foundations</strong></li>
+          <li><span>02</span><strong>Responsive Web Development</strong></li>
+          <li><span>03</span><strong>JavaScript Developer</strong></li>
+          <li><span>04</span><strong>React Developer</strong></li>
+          <li><span>05</span><strong>Next.js Engineer</strong></li>
+          <li><span>06</span><strong>Frontend Engineer</strong></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="graduate-advantage" aria-labelledby="graduate-title">
+      <div class="container graduate-layout">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Ready for what comes next</p>
+          <h2 id="graduate-title">Graduate Advantage</h2>
+          <p>Upon successful completion of this program, graduates will be able to:</p>
+        </div>
+        <div class="advantage-grid stagger-group">
+          <article class="advantage-card reveal"><span>01</span><p>Design responsive and accessible web applications.</p></article>
+          <article class="advantage-card reveal"><span>02</span><p>Convert Figma designs into production-ready user interfaces.</p></article>
+          <article class="advantage-card reveal"><span>03</span><p>Build reusable React components.</p></article>
+          <article class="advantage-card reveal"><span>04</span><p>Integrate frontend applications with REST APIs.</p></article>
+          <article class="advantage-card reveal"><span>05</span><p>Collaborate effectively using Agile methodologies and Git workflows.</p></article>
+          <article class="advantage-card reveal"><span>06</span><p>Deploy applications to cloud platforms.</p></article>
+          <article class="advantage-card reveal"><span>07</span><p>Build a professional portfolio showcasing real-world projects.</p></article>
+          <article class="advantage-card reveal"><span>08</span><p>Prepare confidently for frontend development interviews and technical assessments.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sdd-section" id="sdd-workflow" aria-labelledby="sdd-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">Think clearly, then build</p>
+          <h2 id="sdd-title">Specification-Driven Development Workflow</h2>
+          <p>The course follows a Specification-Driven Development (SDD) approach, ensuring that learners understand the business problem before implementing technical solutions.</p>
+        </div>
+        <ol class="sdd-flow reveal">
+          <li><span>01</span><strong>Client Problem</strong></li>
+          <li><span>02</span><strong>Project Statement</strong></li>
+          <li><span>03</span><strong>Project Specification</strong></li>
+          <li><span>04</span><strong>UI/UX Design</strong></li>
+          <li><span>05</span><strong>Frontend Development</strong></li>
+          <li><span>06</span><strong>Testing &amp; Quality Assurance</strong></li>
+          <li><span>07</span><strong>Deployment</strong></li>
+          <li><span>08</span><strong>Project Demonstration &amp; Presentation</strong></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#hero">
+          <span class="brand-mark" aria-hidden="true">FE</span>
+          <span class="brand-copy"><strong>Frontend</strong><small>Engineering</small></span>
+        </a>
+        <p>Design. Build. Test. Deploy.</p>
+      </div>
+      <div>
+        <h2>Course</h2>
+        <a href="#course-mission">Mission</a>
+        <a href="#learning-pathway">Learning Pathway</a>
+        <a href="#capstone-project">Capstone Project</a>
+      </div>
+      <div>
+        <h2>Practice</h2>
+        <a href="#project-specification">Project Specification</a>
+        <a href="#agile-workflow">Agile Workflow</a>
+        <a href="#sdd-workflow">SDD Workflow</a>
+      </div>
+      <div class="footer-cta">
+        <h2>Start the pathway.</h2>
+        <a class="button button-light" href="#hero">Back to the beginning <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Frontend Engineering Course</p>
+      <p>Built with semantic HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top"><span aria-hidden="true">↑</span></button>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <script src="script.js?v=20260703" defer></script>
+</body>
+</html>
